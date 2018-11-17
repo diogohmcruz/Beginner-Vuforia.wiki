@@ -1,1 +1,1 @@
-Made by [Diogo Cruz](https://github.com/BlueDi) & [Nuno Neto](https://github.com/excelsi0r)
+Made by [BlueDi](https://github.com/BlueDi) & [excelsi0r](https://github.com/excelsi0r)
