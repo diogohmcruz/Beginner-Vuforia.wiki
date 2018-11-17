@@ -9,4 +9,4 @@ There are three mini-projects:
 
 These projects are good to understand how [Unity](https://unity3d.com) and [Vuforia](https://www.vuforia.com/) work, and each of them tries to demonstrate a feature of the tools. 
 
-We interact with these projects via a [augmented reality (AR)](https://en.wikipedia.org/wiki/Augmented_reality) mark that we call “Main Agent”. This special [AR](https://en.wikipedia.org/wiki/Augmented_reality) mark can interact with the other mini-project marks and activate them.
+We interact with these projects via a [augmented reality (AR)](https://en.wikipedia.org/wiki/Augmented_reality) mark that we call [“Main Agent”](https://github.com/BlueDi/Beginner-Vuforia/wiki/Main-Agent). This special [AR](https://en.wikipedia.org/wiki/Augmented_reality) mark can interact with the other mini-project marks and activate them.
