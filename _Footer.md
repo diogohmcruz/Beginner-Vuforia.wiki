@@ -1,0 +1,1 @@
+Made by [Diogo Cruz](https://github.com/BlueDi) & [Nuno Neto](https://github.com/excelsi0r)
